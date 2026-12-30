@@ -1,6 +1,6 @@
 # Page Golf
 
-Play mini golf on any web page.
+Play mini golf on any web page. **[Try it here](https://ucagriyildirim.github.io/page-golf/)**
 
 ![A ball bouncing off paragraphs and dropping into a link](docs/demo.gif)
 
@@ -17,7 +17,7 @@ Pull the ball back, aim, let go. Five holes, with a par for each one. Press Esc 
 
 ## Play on any site
 
-Open `index.html`, drag the **Page Golf** link to your bookmarks bar, then click it on any page.
+Open the [demo page](https://ucagriyildirim.github.io/page-golf/), drag the **Page Golf** link to your bookmarks bar, then click it on any page.
 
 The holes are picked so that the ball can always reach them: before you start, the game floods the page from the tee and only uses links it can get to.
 
